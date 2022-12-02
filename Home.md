@@ -23,3 +23,6 @@ It also has some handy methods for simulating some bash command line functions:
 * File.head
 * File.tail
 
+## Methods that fell by the wayside
+
+The `File.touch` method was not ported since core Crystal already implements that method.
