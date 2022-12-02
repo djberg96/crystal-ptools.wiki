@@ -1,0 +1,25 @@
+## What is ptools?
+
+Originally short for "power tools", this is a port of my Ruby library called "ptools": https://github.com/djberg96/ptools
+
+It is simply a collection of additional methods for the `File` class.
+
+## What are the extra methods?
+
+Most of the methods are file type checkers with a focus on images. These include:
+
+* File.jpg?
+* File.gif?
+* File.ico?
+* File.png?
+* File.tiff?
+* File.image?
+* File.binary?
+
+It also has some handy methods for simulating some bash command line functions:
+
+* File.which
+* File.whereis
+* File.head
+* File.tail
+
