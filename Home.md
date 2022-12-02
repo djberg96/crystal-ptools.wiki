@@ -22,6 +22,9 @@ It also has some handy methods for simulating some bash command line functions:
 * File.whereis
 * File.head
 * File.tail
+* File.wc
+
+Note that the `File.wc` method is not quite identical to the Ruby version, as I decided to drop the "all" option.
 
 These were not in the original ptools library, but were added here:
 
