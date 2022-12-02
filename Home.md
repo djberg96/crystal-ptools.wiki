@@ -23,6 +23,10 @@ It also has some handy methods for simulating some bash command line functions:
 * File.head
 * File.tail
 
+These were not in the original ptools library, but were added here:
+
+* File.readn
+
 ## Methods that fell by the wayside
 
 The `File.touch` method was not ported since core Crystal already implements that method.
